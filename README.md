@@ -18,9 +18,11 @@ Python · scikit-learn · pandas · matplotlib
 
 # Run it
 pip install scikit-learn pandas matplotlib
+
 python breast_cancer.py
 
 # Repo contents
 breast_cancer.py — preprocessing, three-kernel comparison, evaluation
+
 charts/ — confusion matrices and F1 comparison
 
